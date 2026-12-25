@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.vscode/
+.ipynb_checkpoints/
+outputs_smoke*/
+report_smoke/

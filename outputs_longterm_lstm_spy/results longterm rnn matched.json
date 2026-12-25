@@ -1,0 +1,197 @@
+{
+  "label": "RNN_MATCHED (Long-Term)",
+  "author": "RNN_MATCHED (Long-Term)",
+  "horizon": "longterm",
+  "interval": "1d",
+  "periods_per_year": 252,
+  "smoke_test_synthetic_data": false,
+  "ticker": "SPY",
+  "hashes": {
+    "backtest.py": "74c1dd985176b8ca843a6ba83c6cb43ad9f90c0d7f294efe53080313f706e23c",
+    "metrics.py": "285b30e69d9a490fc3ae9f1e8a228fe15fd9bae53d67d75645275a1cd9fd6162"
+  },
+  "meta": {
+    "horizon": "longterm",
+    "model": "rnn_matched",
+    "folds": 16,
+    "n_seeds": 3,
+    "param_count": 13890,
+    "median_best_epoch": 17.5,
+    "first_oos_date": "2010-11-22",
+    "last_oos_date": "2026-11-18"
+  },
+  "skill": {
+    "pearson_r": 0.005,
+    "spearman_rho": 0.0155,
+    "directional_accuracy_pct": 52.78,
+    "up_day_base_rate_pct": 55.1
+  },
+  "sharpe_diff_vs_bh_95ci": [
+    -0.2922,
+    0.0294
+  ],
+  "analysis": {
+    "gates": {
+      "available": false
+    },
+    "crash_zones": {
+      "2011 Euro Debt": {
+        "strategy_ret_pct": -8.59,
+        "bh_ret_pct": -10.52,
+        "avg_exposure_pct": 83.0
+      },
+      "2018 Q4 Selloff": {
+        "strategy_ret_pct": -9.09,
+        "bh_ret_pct": -14.55,
+        "avg_exposure_pct": 81.3
+      },
+      "2020 COVID Crash": {
+        "strategy_ret_pct": -15.5,
+        "bh_ret_pct": -22.03,
+        "avg_exposure_pct": 82.3
+      },
+      "2022 Bear Market": {
+        "strategy_ret_pct": -14.93,
+        "bh_ret_pct": -22.3,
+        "avg_exposure_pct": 75.4
+      }
+    },
+    "confusion_matrix": {
+      "TP": 1751,
+      "FP": 1434,
+      "TN": 372,
+      "FN": 465,
+      "precision_pct": 54.98,
+      "recall_sensitivity_pct": 79.02,
+      "specificity_pct": 20.6,
+      "f1_pct": 64.84
+    },
+    "prediction_lag": {
+      "corr_lag0_true_skill": 0.005,
+      "corr_lag1_persistence": 0.0162
+    },
+    "vol_regimes": {
+      "low_vol": {
+        "bars": 2011,
+        "sharpe": 1.32,
+        "avg_exposure_pct": 52.3
+      },
+      "high_vol": {
+        "bars": 2011,
+        "sharpe": 0.622,
+        "avg_exposure_pct": 67.4
+      }
+    },
+    "cost_sweep": {
+      "0bps": {
+        "sharpe": 0.707,
+        "roi_pct": 284.95,
+        "trades": 744
+      },
+      "5bps": {
+        "sharpe": 0.707,
+        "roi_pct": 256.66,
+        "trades": 744
+      },
+      "10bps": {
+        "sharpe": 0.707,
+        "roi_pct": 230.44,
+        "trades": 744
+      },
+      "20bps": {
+        "sharpe": 0.707,
+        "roi_pct": 183.64,
+        "trades": 744
+      }
+    }
+  },
+  "metrics": {
+    "strategy": {
+      "Total ROI (%)": 256.66,
+      "CAGR (%)": 8.29,
+      "Net Profit (INR)": 256661.06,
+      "Directional Accuracy (%)": 52.69,
+      "Profit Factor": 1.172,
+      "Total Trades": 744,
+      "Avg Exposure (%)": 59.86,
+      "MDD (%)": -27.93,
+      "Calmar": 0.297,
+      "VaR95 (%)": -1.17,
+      "VaR95 (INR)": -4185.28,
+      "Sharpe": 0.707,
+      "Sortino": 0.808,
+      "RMSE (USD)": 3.628,
+      "MAPE (%)": 0.725
+    },
+    "benchmarks": {
+      "buy_and_hold": {
+        "Total ROI (%)": 688.4,
+        "CAGR (%)": 13.81,
+        "Net Profit (INR)": 688398.33,
+        "Directional Accuracy (%)": 52.69,
+        "Profit Factor": 1.175,
+        "Total Trades": 1,
+        "Avg Exposure (%)": 100.0,
+        "MDD (%)": -33.72,
+        "Calmar": 0.41,
+        "VaR95 (%)": -1.62,
+        "VaR95 (INR)": -12787.2,
+        "Sharpe": 0.847,
+        "Sortino": 1.041,
+        "RMSE (USD)": 3.628,
+        "MAPE (%)": 0.725
+      },
+      "constant_exposure": {
+        "Total ROI (%)": 263.87,
+        "CAGR (%)": 8.43,
+        "Net Profit (INR)": 263869.98,
+        "Directional Accuracy (%)": 52.69,
+        "Profit Factor": 1.175,
+        "Total Trades": 1,
+        "Avg Exposure (%)": 59.86,
+        "MDD (%)": -21.25,
+        "Calmar": 0.397,
+        "VaR95 (%)": -0.97,
+        "VaR95 (INR)": -3532.62,
+        "Sharpe": 0.847,
+        "Sortino": 1.041,
+        "RMSE (USD)": 3.628,
+        "MAPE (%)": 0.725
+      },
+      "sma200": {
+        "Total ROI (%)": 351.83,
+        "CAGR (%)": 9.91,
+        "Net Profit (INR)": 351830.22,
+        "Directional Accuracy (%)": 52.69,
+        "Profit Factor": 1.18,
+        "Total Trades": 79,
+        "Avg Exposure (%)": 85.01,
+        "MDD (%)": -20.68,
+        "Calmar": 0.479,
+        "VaR95 (%)": -1.26,
+        "VaR95 (INR)": -5705.26,
+        "Sharpe": 0.88,
+        "Sortino": 1.023,
+        "RMSE (USD)": 3.628,
+        "MAPE (%)": 0.725
+      },
+      "vol_target_10": {
+        "Total ROI (%)": 304.86,
+        "CAGR (%)": 9.16,
+        "Net Profit (INR)": 304863.63,
+        "Directional Accuracy (%)": 52.69,
+        "Profit Factor": 1.17,
+        "Total Trades": 282,
+        "Avg Exposure (%)": 76.54,
+        "MDD (%)": -12.98,
+        "Calmar": 0.706,
+        "VaR95 (%)": -1.1,
+        "VaR95 (INR)": -4435.91,
+        "Sharpe": 0.912,
+        "Sortino": 1.179,
+        "RMSE (USD)": 3.628,
+        "MAPE (%)": 0.725
+      }
+    }
+  }
+}

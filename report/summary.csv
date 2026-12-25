@@ -1,0 +1,5 @@
+Horizon,Model,Params,Sharpe,Sortino,CAGR (%),MDD (%),Avg Exp (%),Trades,Dir Acc (%),Pearson r
+Long-Term,LSTM,15106,0.803,0.959,10.17,-25.21,72.2,146,52.76,0.0046
+Long-Term,RNN,3874,0.76,0.869,8.9,-28.62,62.6,810,51.59,0.0081
+Intraday,LSTM,14466,-5.226,-5.084,-14.61,-2.68,11.52,15,42.07,-0.0823
+Intraday,RNN,3714,-3.071,-3.79,-4.27,-0.93,7.78,7,50.36,-0.0048

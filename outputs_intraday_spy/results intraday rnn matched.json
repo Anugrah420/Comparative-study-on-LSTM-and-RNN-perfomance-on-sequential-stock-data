@@ -1,0 +1,176 @@
+{
+  "label": "RNN_MATCHED (Intraday)",
+  "author": "RNN_MATCHED (Intraday)",
+  "horizon": "intraday",
+  "interval": "15m",
+  "periods_per_year": 6552,
+  "smoke_test_synthetic_data": false,
+  "ticker": "SPY",
+  "hashes": {
+    "backtest.py": "74c1dd985176b8ca843a6ba83c6cb43ad9f90c0d7f294efe53080313f706e23c",
+    "metrics.py": "285b30e69d9a490fc3ae9f1e8a228fe15fd9bae53d67d75645275a1cd9fd6162"
+  },
+  "meta": {
+    "horizon": "intraday",
+    "model": "rnn_matched",
+    "folds": 7,
+    "n_seeds": 3,
+    "param_count": 13570,
+    "median_best_epoch": 57.0,
+    "first_oos_date": "2026-11-09 10:00:00",
+    "last_oos_date": "2026-12-24 12:45:00"
+  },
+  "skill": {
+    "pearson_r": -0.103,
+    "spearman_rho": -0.0878,
+    "directional_accuracy_pct": 49.52,
+    "up_day_base_rate_pct": 47.36
+  },
+  "sharpe_diff_vs_bh_95ci": [
+    -4.5331,
+    0.4294
+  ],
+  "analysis": {
+    "gates": {
+      "available": false
+    },
+    "crash_zones": {},
+    "confusion_matrix": {
+      "TP": 128,
+      "FP": 154,
+      "TN": 284,
+      "FN": 266,
+      "precision_pct": 45.39,
+      "recall_sensitivity_pct": 32.49,
+      "specificity_pct": 64.84,
+      "f1_pct": 37.87
+    },
+    "prediction_lag": {
+      "corr_lag0_true_skill": -0.103,
+      "corr_lag1_persistence": -0.0913
+    },
+    "vol_regimes": {
+      "low_vol": {
+        "bars": 416,
+        "sharpe": -0.614,
+        "avg_exposure_pct": 5.5
+      },
+      "high_vol": {
+        "bars": 416,
+        "sharpe": -7.163,
+        "avg_exposure_pct": 5.5
+      }
+    },
+    "cost_sweep": {
+      "0bps": {
+        "sharpe": -4.925,
+        "roi_pct": -0.77,
+        "trades": 10
+      },
+      "5bps": {
+        "sharpe": -4.925,
+        "roi_pct": -0.91,
+        "trades": 10
+      },
+      "10bps": {
+        "sharpe": -4.925,
+        "roi_pct": -1.05,
+        "trades": 10
+      },
+      "20bps": {
+        "sharpe": -4.925,
+        "roi_pct": -1.33,
+        "trades": 10
+      }
+    }
+  },
+  "metrics": {
+    "strategy": {
+      "Total ROI (%)": -0.91,
+      "CAGR (%)": -6.95,
+      "Net Profit (INR)": -910.8,
+      "Directional Accuracy (%)": 46.51,
+      "Profit Factor": 0.776,
+      "Total Trades": 10,
+      "Avg Exposure (%)": 5.49,
+      "MDD (%)": -1.2,
+      "Calmar": -5.802,
+      "VaR95 (%)": -0.02,
+      "VaR95 (INR)": -15.74,
+      "Sharpe": -4.925,
+      "Sortino": -4.275,
+      "RMSE (USD)": 1.347,
+      "MAPE (%)": 0.132
+    },
+    "benchmarks": {
+      "buy_and_hold": {
+        "Total ROI (%)": -5.14,
+        "CAGR (%)": -34.01,
+        "Net Profit (INR)": -5140.54,
+        "Directional Accuracy (%)": 46.51,
+        "Profit Factor": 0.907,
+        "Total Trades": 1,
+        "Avg Exposure (%)": 100.0,
+        "MDD (%)": -10.92,
+        "Calmar": -3.113,
+        "VaR95 (%)": -0.28,
+        "VaR95 (INR)": -269.42,
+        "Sharpe": -2.719,
+        "Sortino": -3.662,
+        "RMSE (USD)": 1.347,
+        "MAPE (%)": 0.132
+      },
+      "constant_exposure": {
+        "Total ROI (%)": -0.28,
+        "CAGR (%)": -2.2,
+        "Net Profit (INR)": -282.32,
+        "Directional Accuracy (%)": 46.51,
+        "Profit Factor": 0.907,
+        "Total Trades": 1,
+        "Avg Exposure (%)": 5.49,
+        "MDD (%)": -0.63,
+        "Calmar": -3.511,
+        "VaR95 (%)": -0.02,
+        "VaR95 (INR)": -15.56,
+        "Sharpe": -2.719,
+        "Sortino": -3.662,
+        "RMSE (USD)": 1.347,
+        "MAPE (%)": 0.132
+      },
+      "sma50": {
+        "Total ROI (%)": -5.14,
+        "CAGR (%)": -34.01,
+        "Net Profit (INR)": -5140.54,
+        "Directional Accuracy (%)": 46.51,
+        "Profit Factor": 0.907,
+        "Total Trades": 1,
+        "Avg Exposure (%)": 100.0,
+        "MDD (%)": -10.92,
+        "Calmar": -3.113,
+        "VaR95 (%)": -0.28,
+        "VaR95 (INR)": -269.42,
+        "Sharpe": -2.719,
+        "Sortino": -3.662,
+        "RMSE (USD)": 1.347,
+        "MAPE (%)": 0.132
+      },
+      "vol_target_10": {
+        "Total ROI (%)": -5.14,
+        "CAGR (%)": -34.01,
+        "Net Profit (INR)": -5140.54,
+        "Directional Accuracy (%)": 46.51,
+        "Profit Factor": 0.907,
+        "Total Trades": 1,
+        "Avg Exposure (%)": 100.0,
+        "MDD (%)": -10.92,
+        "Calmar": -3.113,
+        "VaR95 (%)": -0.28,
+        "VaR95 (INR)": -269.42,
+        "Sharpe": -2.719,
+        "Sortino": -3.662,
+        "RMSE (USD)": 1.347,
+        "MAPE (%)": 0.132
+      }
+    }
+  }
+}
